@@ -8,6 +8,8 @@ A simple console calculator made with C#.
 - Division by zero check.
 - Runs in a loop, press 'q' to quit.
 
+#
+
 - (Turkish Ver.)
 - # Başlangıç Seviyesideki bir C# Hesap Makinesi
 
