@@ -1,4 +1,6 @@
-(English Ver.)
+
+
+- (English Ver.)
 # A Beginner C# Calculator
 
 A simple console calculator made with C#.
